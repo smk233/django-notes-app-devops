@@ -1,30 +1,163 @@
-# Simple Notes App for TWS Community
-This is a simple notes app built with React and Django.
+# Django Notes App - DevOps Deployment Project
 
-## Requirements
-1. Python 3.9
-2. Node.js
-3. React
+A production-ready Django Notes Application deployed using Docker, Docker Compose, Nginx, MySQL, and AWS EC2. This project demonstrates containerization, reverse proxy configuration, database integration, and cloud deployment following DevOps best practices.
 
-## Installation
-1. Clone the repository
+---
+
+## Project Architecture
+
+```text
+User
+  |
+  v
+AWS EC2 Instance
+  |
+  v
+Nginx Reverse Proxy (Docker)
+  |
+  v
+Django Application (Gunicorn)
+  |
+  v
+MySQL Database
 ```
-git clone https://github.com/LondheShubham153/django-notes-app.git
+
+---
+
+## Technologies Used
+
+* Python 3.9
+* Django
+* MySQL
+* Docker
+* Docker Compose
+* Nginx
+* Gunicorn
+* Git & GitHub
+* AWS EC2
+* Linux (Ubuntu)
+
+---
+
+## Features
+
+* Dockerized Django application
+* MySQL database integration
+* Nginx reverse proxy setup
+* Multi-container orchestration using Docker Compose
+* Production-ready deployment structure
+* Persistent database storage
+* Cloud deployment on AWS EC2
+
+---
+
+## Prerequisites
+
+Before starting, ensure the following are installed:
+
+* Docker
+* Docker Compose
+* Git
+* AWS EC2 Ubuntu Instance (Optional for Cloud Deployment)
+
+---
+
+## Clone Repository
+
+```bash
+git clone https://github.com/smk233/django-notes-app-devops.git
+cd django-notes-app-devops
 ```
 
-2. Build the app
-```
-docker build -t notes-app .
-```
+---
 
-3. Run the app
-```
-docker run -d -p 8000:8000 notes-app:latest
+## Build and Run Using Docker Compose
+
+```bash
+docker compose up --build -d
 ```
 
-## Nginx
+Verify containers:
 
-Install Nginx reverse proxy to make this application available
+```bash
+docker ps
+```
 
-`sudo apt-get update`
-`sudo apt install nginx`
+---
+
+## Stop Application
+
+```bash
+docker compose down
+```
+
+---
+
+## Project Structure
+
+```text
+django-notes-app-devops/
+│
+├── api/
+├── mynotes/
+├── notesapp/
+├── nginx/
+│   ├── Dockerfile
+│   └── default.conf
+│
+├── Dockerfile
+├── docker-compose.yml
+├── Jenkinsfile
+├── Procfile
+├── requirements.txt
+├── manage.py
+└── README.md
+```
+
+---
+
+## Deployment on AWS EC2
+
+1. Launch Ubuntu EC2 Instance
+2. Install Docker and Docker Compose
+3. Clone Repository
+4. Configure Environment Variables
+5. Run Docker Compose
+6. Access Application via EC2 Public IP
+
+Example:
+
+```bash
+http://<EC2-PUBLIC-IP>
+```
+
+---
+
+## DevOps Concepts Implemented
+
+* Containerization with Docker
+* Multi-container deployment using Docker Compose
+* Reverse Proxy using Nginx
+* Database Management with MySQL
+* Infrastructure on AWS EC2
+* Source Code Management using Git & GitHub
+* Deployment Troubleshooting and Monitoring
+
+---
+
+## What I Learned
+
+* Built and deployed a full-stack Django application using Docker and AWS.
+* Configured Nginx as a reverse proxy for Django applications.
+* Managed MySQL database connectivity inside Docker networks.
+* Troubleshot real-world deployment issues including container communication and database connection failures.
+* Applied DevOps practices for application deployment and infrastructure management.
+
+---
+
+## Author
+
+Sumit Kumar
+
+GitHub: https://github.com/smk233
+LinkedIn: https://www.linkedin.com/in/sumit-kumar
