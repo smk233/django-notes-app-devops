@@ -155,9 +155,25 @@ http://<EC2-PUBLIC-IP>
 
 ---
 
+## Acknowledgements
+
+This project is based on the original Django Notes App by Shubham Londhe:
+
+https://github.com/LondheShubham153/django-notes-app
+
+I extended the project by adding Docker, Docker Compose, MySQL, Nginx, and AWS EC2 deployment as part of my DevOps learning journey.
+
+---
+
+## License
+
+This repository is based on an open-source project by Shubham Londhe and includes my DevOps-related modifications and deployment enhancements. Credit for the original application goes to the original author.
+
+---
+
 ## Author
 
 Sumit Kumar
 
 GitHub: https://github.com/smk233
-LinkedIn: https://www.linkedin.com/in/sumit-kumar
+LinkedIn: https://www.linkedin.com/in/sumitsmk
